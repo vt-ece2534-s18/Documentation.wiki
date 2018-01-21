@@ -48,8 +48,6 @@ This will give you a large *installer.exe file. Run it to install the IDE on you
 
 ## 4.  Prepare your first project
 
-Your projects will be created on github. 
-
 * You will test the installation by downloading and compiling an application. We
 will use the application we have discussed in Lecture 2. This application is stored on
 GitHub. You will need a github account before you are able to complete the download.
@@ -63,8 +61,8 @@ access to an import wizard.
 * The tool then asks you to select a source code location. Double-click on the entry
 'Clone URI' to get access to a Git Repository Window.
 
-* Fill it out as follows. In 'URI', type 'https://github.com/vt-ece2534-s18/msp432-
-impatient-led'. You will notice that this automatically lls out several other elds.
+* Fill it out as follows. In 'URI', type 'https://github.com/vt-ece2534-s18/msp432-impatient-led'. 
+You will notice that this automatically fills out several other elds.
 
 * To download from GitHub, you also need to enter your GitHub account information.
 Add your GitHub username and your GitHub password. Select the option 'Store in
@@ -79,7 +77,7 @@ will use a 'git' subdirectory on your windows Home Directory. That choice is OK.
 * The wizard then asks you how to import the project. You can follow the default option,
 'Import existing Eclipse projects'.
 
-* In the last window, select 'nish' while ensuring that a project 'msp4320-impatient-led'
+* In the last window, select 'finish' while ensuring that a project 'msp4320-impatient-led'
 is selected for installation.
 
 * When the download process completes, you will notice that your Project Explorer has
@@ -89,7 +87,7 @@ project.
 * You will now test the CCS installation by compiling this project. Click on the project
 name (msp432p4-impatient-led), and next click on the hammer.
 
-* When the compilation nishes, the 'console' will show several compilation commands.
+* When the compilation finishes, the 'console' will show several compilation commands.
 The last few lines should read 'Finished building target: msp432p4-impatient-led.out'
 and 'Build nished'. That indicates everything was installed correctly. You are now
 ready to program the MSP432P4!
