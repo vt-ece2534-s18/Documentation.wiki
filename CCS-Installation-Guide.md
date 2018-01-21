@@ -50,68 +50,47 @@ This will give you a large *installer.exe file. Run it to install the IDE on you
 
 Your projects will be created on github. 
 
-NOTE: Github maintains a master copy of your project. When you start working on a project, you will create a local copy. This is called 'cloning' or 'checking out' the project. Once you are done with your design, you will then send back your changes to your master copy on github. This is called 'committing your changes' in the local repository and 'pushing your changes' to the remote repository on github. Following are step by step instructions on how to do this-
+* You will test the installation by downloading and compiling an application. We
+will use the application we have discussed in Lecture 2. This application is stored on
+GitHub. You will need a github account before you are able to complete the download.
 
-•	Log in to github and navigate to the following link: https://classroom.github.com/a/KaK9ACpq
+* Select 'View - Project Explorer' from the top-level menu. You will see a new pane
+called 'Project Explorer'. Right-click in this pane and select 'Import' - 'Import' to get
+access to an import wizard.
 
-•	Accept the assignment with a green button. Clicking on this will create a repository for you on github. 
+* In the import wizard, Select 'Git' and double-click 'Projects from Git'.
 
-•	Once the repository has been created, copy the URL of the repository which will look something like: https://github.com/vt-ece2534-s18/msp432p4-impatient-led-your-username
+* The tool then asks you to select a source code location. Double-click on the entry
+'Clone URI' to get access to a Git Repository Window.
 
-•	Go back to CCS. Click on View-> Project Explorer
+* Fill it out as follows. In 'URI', type 'https://github.com/vt-ece2534-s18/msp432-
+impatient-led'. You will notice that this automatically lls out several other elds.
 
+* To download from GitHub, you also need to enter your GitHub account information.
+Add your GitHub username and your GitHub password. Select the option 'Store in
+Secure Store' so that you will have to enter your password only once. Click Next.
 
- 
-•	Right-click anywhere in the Project Explorer pane, and select Import -> Import -> Git -> Projects from Git
+* The wizard then asks you to select the 'branch' you would like to download. Select
+the single available 'master' branch.
 
-<p align="center"><img width="429" alt="msp_pic9" src="https://user-images.githubusercontent.com/22480469/35188101-a0e6db26-fde4-11e7-8295-2ba26d89d58f.PNG"></p>
+* The wizard nally picks a location on your harddisk to download into. By default, it
+will use a 'git' subdirectory on your windows Home Directory. That choice is OK.
 
-•	In the pop-up window, double click on Clone URL
+* The wizard then asks you how to import the project. You can follow the default option,
+'Import existing Eclipse projects'.
 
-•	Paste the URL link in the popup window. The window has also an 'authentication' part where you need to fill out your github user name and password. You can enable 'Store in Secure Store' so that you have to type in your password only once.
+* In the last window, select 'nish' while ensuring that a project 'msp4320-impatient-led'
+is selected for installation.
 
-•	Keep pressing Next and then Finish to download your project into a local directory on your disk.
+* When the download process completes, you will notice that your Project Explorer has
+now its rst project, msp432p4-impatient-led'. Great. You just created your rst CCS
+project.
 
-•	Your project is now ready to be compiled and executed.
+* You will now test the CCS installation by compiling this project. Click on the project
+name (msp432p4-impatient-led), and next click on the hammer.
 
-##  4.	Compile and run the project
-
-•	Click on the name of the project in the Project Explorer window on the left hand side. This will set the selected project as the main project. If you do not see the project explorer window, go to View -> Project Explorer.
-
-•	Build it by clicking on the little hammer icon.   <img width="19" alt="hammer" src="https://user-images.githubusercontent.com/22480469/35188123-16420fb2-fde5-11e7-9536-f5787a8f60fc.PNG">
-    
-     
-•	Once the project has finished building, click on the bug icon <img width="17" alt="debug" src="https://user-images.githubusercontent.com/22480469/35188131-30335bce-fde5-11e7-9b4a-d55e5c399df2.PNG">
-       to start debugging. The debugging is successful only if the board is connected and powered.
-
-•	Once the debugger is running, you see a red stop button and a green play button. <img width="39" alt="extrabuttons" src="https://user-images.githubusercontent.com/22480469/35188149-7bf1fa66-fde5-11e7-963d-a26857cda1aa.PNG">
-
-•	Press the play button and a RED LED on the board starts blinking impatiently.
-
-•	Pressing the red button will stop the program and take you back to the edit window.
-
-•	Make a change in main.c to slow down the LED. Then, recompile and rerun the program on your board using the debugger.
-
-## 5. Committing your result and returning it to github
-
-•	One you are ready to submit your project result, proceed as follows.
-
-•	First, make sure you have saved all source files. Next, right-click the project name and select 'clean project'. This removes intermediate files that you don't need to keep.
-
-•	Right-click the project, scroll down to Team and select Team -> Commit
-
-•	You will see a window appear that lists the changes you've made in the top left corner as 'unstaged changes'. Click on main and drag it to 'staged changes'. When you stage a change, it means you are marking it as to be send back to github. In principle, we will always send all changes back to github, so we would select any file found in unstages changes and drag it to staged changes.
-
-•	In the window pane on the left, you see a 'commit message'. You have to write a message that describe the change you did. For example "Now the LED is blinking slower!".
-
-•	Finally, you can select 'Commit and Push' (NOT 'commit'. You need to have 'push' to have the result visible in github).
-
-•	When this is done, a final window will appear 'pushed to ...'. That will serve as a verification that the push operation is complete.
-
-To double check the final result, you can navigate to the remote github repository for your project (https://github.com/vt-ece4530-f17/msp432p4-impatient-led-username) (where username is your github username), and check main.c. You will find that it is changed. If you can see this change, it means that the TA will be able to see the change as well. If you CANNOT see this change, it means that you have not updated github, and hence your work is not complete! Start over from 5 and try again.
-
-
-
-
-
+* When the compilation nishes, the 'console' will show several compilation commands.
+The last few lines should read 'Finished building target: msp432p4-impatient-led.out'
+and 'Build nished'. That indicates everything was installed correctly. You are now
+ready to program the MSP432P4!
 
