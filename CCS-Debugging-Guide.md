@@ -14,7 +14,7 @@ Let us now have a look at the toolbar in the Code Composer Studio.
 ![debug](https://user-images.githubusercontent.com/31828834/38169252-466d0dba-3533-11e8-8768-a67d92a5922b.PNG)
 
 
-Most of us would be familiar with **Start/Resume**,** Pause** and **Stop/Exit** buttons. These  3 buttons along with the next 3 buttons form the debugger of the Code Composer Studio. 
+Most of us would be familiar with **Start/Resume**, ** Pause** and **Stop/Exit** buttons. These  3 buttons along with the next 3 buttons form the debugger of the Code Composer Studio. 
 These buttons are **Step Into**, **Step Over** and **Step Return**.
 
 **Step 1**: 
