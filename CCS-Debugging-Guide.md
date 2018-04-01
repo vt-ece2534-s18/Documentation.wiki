@@ -20,37 +20,49 @@ These buttons are **Step Into**, **Step Over** and **Step Return**.
 **Step 1**: 
 **Inserting Breakpoints**
 * Breakpoints are included in your program when you double-click the line you wish to investigate.
+* You can see a blue-colored diamond appear on the line where you inserted the breakpoint.
+![one](https://user-images.githubusercontent.com/31828834/38169271-c39c41ca-3533-11e8-94da-e8b9ec1d2038.PNG)
 * Introducing breakpoints enables the program to run until the particular line where it was inserted. After that, you could use the following 3 buttons (as need be) to further debug your program.
 
+
 **Step 2**:
-1. **Using the Step Into button:**
+![buttons](https://user-images.githubusercontent.com/31828834/38169275-f74b3030-3533-11e8-9c37-1e1688b97fa5.PNG)
+1. **Using the Step Into button:** ![stepinto](https://user-images.githubusercontent.com/31828834/38169288-4af18982-3534-11e8-9b5d-60df0875c8dc.PNG)
 * Use this button when you wish to investigate where does your function flow into.
 * For example, in your main function, you have a function called as InitGraphics(). 
-* As this was a part of the starter code, you do not know what does this function do, and where is the flow of the program after this.
+* As this was a part of the starter code and you do not know what does this function do, and where is the flow of the program after this.
 * Introduce a Breakpoint in this line.
+![one](https://user-images.githubusercontent.com/31828834/38169271-c39c41ca-3533-11e8-94da-e8b9ec1d2038.PNG)
 * The program runs till the point where breakpoint was inserted.
 * Next using the Step Into button, you can step into the code line-by-line and see how the program flow is.
+![two](https://user-images.githubusercontent.com/31828834/38169281-044ba436-3534-11e8-90e7-87d949898f06.PNG)
 
-2. **Using the Step Over button:**
+2. **Using the Step Over button:** ![stepover](https://user-images.githubusercontent.com/31828834/38169289-4afbb52e-3534-11e8-9233-c46cdcd2fcb3.PNG)
 * Now that you have used Step Into button on InitGraphics, it will take you to it's function body.
+![two](https://user-images.githubusercontent.com/31828834/38169281-044ba436-3534-11e8-90e7-87d949898f06.PNG)
 * As you can see from the function body of InitGraphics(), it contains, functions like GraphicsinitContext(). 
+* Stepping into each of these individual functions would lead to going deeper into each of these functions.
 * These functions are included in the Graphics Library by the developers and you do not wish to investigate flow through these functions.
+![three](https://user-images.githubusercontent.com/31828834/38169280-043408bc-3534-11e8-8d05-200df84eabd5.PNG)
 * Using Step Into here would thus be time-consuming and so you use the Step Over button here.
 * The Step Over button enables you to move ahead with the next line of code without investigating further into that function.
 
-3. **Using the Step Return button:**
+3. **Using the Step Return button:** ![stepreturm](https://user-images.githubusercontent.com/31828834/38169290-4b0a5b1a-3534-11e8-8b3e-f333c3a28838.PNG)
 * As you go into the further into the body of InitGraphics(), you realize you do not need to debug step-by-step into the inbuilt functions.
 * You wish to jump back to main where you had inserted your breakpoint and investigate further after that.
 * You can use the Step Return button here, which would lead the debugger to the main without breaking the program flow.
 
 **Step 3**:
 * Next we go into visualizing the values of our variables. You must remember printing values in your C program, in order to see if the program is running correctly. In the same way, CCS provides Views for visualising the variables during the course of the program.
- * To view the variables, go to Views -> Variable.
+ * To view the variables, go to **Views -> Variable.**
 
 As you can see, before running the program, the values are not shown since the initialization is not yet done. 
+![vari2](https://user-images.githubusercontent.com/31828834/38169282-045865c2-3534-11e8-968f-6305f258f02b.PNG)
 Run the program and you can see the changes in the variables in real time, and analyze what the error is.
+![five](https://user-images.githubusercontent.com/31828834/38169279-0424ba42-3534-11e8-9a8e-42bb1d292305.PNG)
 
 * Another way is to make use of Expressions. You can insert expressions of variables of your choice, and if the expression is true, the value will be 1. Or else the value will be 0.
 For eg. The following expression checks for joystick's value vx. Since the expression is false, the Value column corresponds to 0.
+![vx](https://user-images.githubusercontent.com/31828834/38169284-0470f5c4-3534-11e8-9053-05e2afce7038.PNG)
 
 Hope this helps in making your program run error-free. Happy Debugging!
