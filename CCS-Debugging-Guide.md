@@ -30,7 +30,7 @@ These buttons are **Step Into**, **Step Over** and **Step Return**.
 1. **Using the Step Into button:** ![stepinto](https://user-images.githubusercontent.com/31828834/38169288-4af18982-3534-11e8-9b5d-60df0875c8dc.PNG)
 * Use this button when you wish to investigate where does your function flow into.
 * For example, in your main function, you have a function called as InitGraphics(). 
-* As this was a part of the starter code and you do not know what does this function do, and where is the flow of the program after this.
+* Suppose this was a part of the starter code and you do not know what does this function do, and where is the flow of the program after this.
 * Introduce a Breakpoint in this line.
 ![one](https://user-images.githubusercontent.com/31828834/38169271-c39c41ca-3533-11e8-94da-e8b9ec1d2038.PNG)
 * The program runs till the point where breakpoint was inserted.
