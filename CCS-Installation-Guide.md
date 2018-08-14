@@ -15,7 +15,7 @@ This will give you a large *installer.exe file. Run it to install the IDE on you
 
  
 
-• Do not make any changes to the Debug Probe prompt and hit finish to kick off the installation. The installation will take some time. Once it is completed, you can choose to create desktop shortcut for ease of access.
+• Do not make any changes to the Debug Probe prompt and hit finish to kick off the installation. The installation will take some time. Once it is completed, you can choose to create a desktop shortcut for ease of access.
 
 • Upon launching CCS, you will be prompted to choose a workspace. The workspace is a folder on your computer where all your files and projects will get stored. You can change the default workspace path to whatever you like and click OK.
 
@@ -37,7 +37,7 @@ This will give you a large *installer.exe file. Run it to install the IDE on you
 
 ## 3.	Academic Kit Installation
 
-•	Click on SimpleLink Academy – v:1.15.02.00 under Software dropdown.
+•	Click on SimpleLink Academy – v:1.15.02.00 under Software drop-down.
 
 
 <p align="center"><img width="280" alt="msp_pic11" src="https://user-images.githubusercontent.com/22480469/35188080-4864adc0-fde4-11e7-9cd9-c2c8c2e97c6d.PNG"></p>
@@ -50,7 +50,7 @@ This will give you a large *installer.exe file. Run it to install the IDE on you
 
 * You will test the installation by downloading and compiling an application. We
 will use the application we have discussed in Lecture 2. This application is stored on
-GitHub. You will need a github account before you are able to complete the download.
+GitHub. You will need a GitHub account before you are able to complete the download.
 
 * Select 'View - Project Explorer' from the top-level menu. You will see a new pane
 called 'Project Explorer'. Right-click in this pane and select 'Import' - 'Import' to get
@@ -71,8 +71,8 @@ Secure Store' so that you will have to enter your password only once. Click Next
 * The wizard then asks you to select the 'branch' you would like to download. Select
 the single available 'master' branch.
 
-* The wizard nally picks a location on your harddisk to download into. By default, it
-will use a 'git' subdirectory on your windows Home Directory. That choice is OK.
+* The wizard nally picks a location on your hard disk to download into. By default, it
+will use a 'git' subdirectory on your Windows Home Directory. That choice is OK.
 
 * The wizard then asks you how to import the project. You can follow the default option,
 'Import existing Eclipse projects'.
