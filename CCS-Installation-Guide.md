@@ -16,7 +16,7 @@ You will develop code for your microcontroller board using Code Composer Studio 
 • Code Composer Studio Version 8 ( currently Release  8.1.0.00011)
 This will give you a large *installer.exe file. Run it to install the IDE on your machine. It is advisable to temporarily disable any antivirus software running on your computer before proceeding with the installation. 
 
-• After agreeing to the license agreement, you will be prompted to change the installation location of the software on your system. You can change it to c:\ti\ccv7
+• After agreeing to the license agreement, you will be prompted to change the installation location of the software on your system. You can change it to c:\ti\ccv8
 
 • You will now be prompted to choose product families to install. Select the SimpleLink MSP432 low power + performance MCUs option and click next.
 
