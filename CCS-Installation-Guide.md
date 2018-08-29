@@ -3,7 +3,7 @@
 ##  1.	CCS Installation
 You will develop code for your microcontroller board using Code Composer Studio Integrated Development Environment (IDE). These tools are available at no cost, and you need to install them on your laptop. To obtain these tools, go to http://www.ti.com/tool/CCSTUDIO click on Download, and download the following:
 
-• Code Composer Studio Version 7 ( Release 7.4.0)
+• Code Composer Studio Version 8 ( currently Release  8.1.0.00011)
 This will give you a large *installer.exe file. Run it to install the IDE on your machine. It is advisable to temporarily disable any antivirus software running on your computer before proceeding with the installation. 
 
 • After agreeing to the license agreement, you will be prompted to change the installation location of the software on your system. You can change it to c:\ti\ccv7
@@ -31,7 +31,7 @@ This will give you a large *installer.exe file. Run it to install the IDE on you
  
 • When starting development, the place to begin is Resource Explorer. Resource Explorer can be accessed by going to View -> Resource Explorer. This tool allows you to access the latest software, documentation, tools and other resources. It may take a few seconds to load.
 
-• Click on Software -> Simplelink MSP432P4 SDK v 1.60.00.12.
+• Click on Software -> Simplelink MSP432P4 SDK v2.20.00.12.
 
 • On the right hand side of the window, scroll down and click on the	<img width="24" alt="msp432_img10" src="https://user-images.githubusercontent.com/22480469/35188067-eee4fdd6-fde3-11e7-946c-e7f4cc890024.PNG">        icon to download the SimpleLink MSP432P4 SDK kit.
 
