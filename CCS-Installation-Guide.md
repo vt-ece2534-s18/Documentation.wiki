@@ -47,7 +47,7 @@ This will give you a large *installer.exe file. Run it to install the IDE on you
 
 ## 4.	Academic Kit Installation
 
-•	Click on SimpleLink Academy – v:1.15.02.00 under Software drop-down.
+•	Click on SimpleLink Academy – v2.20.01.04  under Software drop-down.
 
 
 <p align="center"><img width="280" alt="msp_pic11" src="https://user-images.githubusercontent.com/22480469/35188080-4864adc0-fde4-11e7-9cd9-c2c8c2e97c6d.PNG"></p>
