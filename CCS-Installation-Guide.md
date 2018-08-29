@@ -1,14 +1,15 @@
 # Code Composer Studio Installation Guide
-A few practical points before you start:
+
+##  1. Before you start:
 
 * After you download the setup file and you start the installation, it is better to exit full view for the CCS installation guide and fit it on the side of your installer. That makes it easier to follow instructions. 
 * Make sure you perform the steps accurately. Even a small change may result in unintended behavior for your environment.
-*  The installer suggests that you turn off your virus protection before the installation begins. If you do so, do not forget to turn it back on after installation is finished.
+* The installer suggests that you turn off your virus protection before the installation begins. If you do so, do not forget to turn it back on after installation is finished.
 * While the setup is downloading the files, you may get a prompt from your firewall to give access to a certain file. You need to choose "allow access" in order for the installation to progress.
 * This installation should not take more than half an hour or so unless you have a slow internet connection. 
  
 
-##  1.	CCS Installation
+##  2.	CCS Installation
 You will develop code for your microcontroller board using Code Composer Studio Integrated Development Environment (IDE). These tools are available at no cost, and you need to install them on your laptop. To obtain these tools, go to http://www.ti.com/tool/CCSTUDIO click on Download, and download the following:
 
 • Code Composer Studio Version 8 ( currently Release  8.1.0.00011)
@@ -32,7 +33,7 @@ This will give you a large *installer.exe file. Run it to install the IDE on you
  
 
 
-## 2. Driverlib Installation
+## 3. Driverlib Installation
 
 
 <p align="center"><img width="868" alt="msp_pic3" src="https://user-images.githubusercontent.com/22480469/35188044-64f99762-fde3-11e7-8c21-dd323b22868e.PNG"></p>
@@ -43,7 +44,7 @@ This will give you a large *installer.exe file. Run it to install the IDE on you
 
 • On the right hand side of the window, scroll down and click on the	<img width="24" alt="msp432_img10" src="https://user-images.githubusercontent.com/22480469/35188067-eee4fdd6-fde3-11e7-946c-e7f4cc890024.PNG">        icon to download the SimpleLink MSP432P4 SDK kit.
 
-## 3.	Academic Kit Installation
+## 4.	Academic Kit Installation
 
 •	Click on SimpleLink Academy – v:1.15.02.00 under Software drop-down.
 
@@ -54,7 +55,7 @@ This will give you a large *installer.exe file. Run it to install the IDE on you
 
  
 
-## 4.  Prepare your first project
+## 5.  Prepare your first project
 
 * You will test the installation by downloading and compiling an application. We
 will use the application we have discussed in Lecture 2. This application is stored on
@@ -100,7 +101,7 @@ The last few lines should read 'Finished building target: msp432p4-impatient-led
 and 'Build finished'. That indicates everything was installed correctly. You are now
 ready to program the MSP432P4!
 
-## 5. Program the chip
+## 6. Program the chip
 * Click on the "bug" icon on top of the CCS menu to start debugging the program. You might get a prompt that you need to update the firmware. Press OK and let it update. You will see that CCS switches from "programming mode" to "debugging mode" and the icons and menu options change. 
 * Click on the green triangle icon, "play", to start debugging the program. You should see some activity on your board. This guide is not spoiling what you will see here!
 * Click on the red square icon, "stop", to stop debugging the program and go back to the programming mode. The processor continues to run the code even after you stop debugging.
