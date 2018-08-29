@@ -97,6 +97,11 @@ name (msp432p4-impatient-led), and next click on the hammer.
 
 * When the compilation finishes, the 'console' will show several compilation commands.
 The last few lines should read 'Finished building target: msp432p4-impatient-led.out'
-and 'Build nished'. That indicates everything was installed correctly. You are now
+and 'Build finished'. That indicates everything was installed correctly. You are now
 ready to program the MSP432P4!
+
+## 5. Program the chip
+* Click on the "bug" icon on top of the CCS menu to start debugging the program. You might get a prompt that you need to update the firmware. Press OK and let it update. You will see that CCS switches from "programming mode" to "debugging mode" and the icons and menu options change. 
+* Click on the green triangle icon, "play", to start debugging the program. You should see some activity on your board. This guide is not spoiling what you will see here!
+* Click on the red square icon, "stop", to stop debugging the program and go back to the programming mode. The processor continues to run the code even after you stop debugging.
 
