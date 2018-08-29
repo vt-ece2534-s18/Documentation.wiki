@@ -36,14 +36,15 @@ This will give you a large *installer.exe file. Run it to install the IDE on you
 
 ## 3. Driverlib Installation
 
+You will be greeted by the below screen, whose title is "Getting started". On this screen, choose "Resource Explorer" with the compass icon. 
 
-<p align="center"><img width="868" alt="msp_pic3" src="https://user-images.githubusercontent.com/22480469/35188044-64f99762-fde3-11e7-8c21-dd323b22868e.PNG"></p>
+<p align="center"><img width="868" alt="msp_pic3" src="https://user-images.githubusercontent.com/22777391/44811176-f303d880-aba1-11e8-8b3b-a64f979ff348.png"></p>
  
-• When starting development, the place to begin is Resource Explorer. Resource Explorer can be accessed by going to View -> Resource Explorer. This tool allows you to access the latest software, documentation, tools and other resources. It may take a few seconds to load.
+Resource explorer allows you to access the latest software, documentation, tools and other resources. It may take a few seconds to load. In the middle column, click on Software -> Simplelink MSP432P4 SDK v2.20.00.12.
 
-• Click on Software -> Simplelink MSP432P4 SDK v2.20.00.12.
+![](https://user-images.githubusercontent.com/22777391/44811111-c18b0d00-aba1-11e8-941e-3510f4a0840c.png)
 
-• On the right hand side of the window, scroll down and click on the	<img width="24" alt="msp432_img10" src="https://user-images.githubusercontent.com/22480469/35188067-eee4fdd6-fde3-11e7-946c-e7f4cc890024.PNG">        icon to download the SimpleLink MSP432P4 SDK kit.
+• On the right hand side of the window, scroll down and click on the	<img width="24" alt="msp432_img10" src="https://user-images.githubusercontent.com/22480469/35188067-eee4fdd6-fde3-11e7-946c-e7f4cc890024.PNG">        icon to download and install the SimpleLink MSP432P4 SDK kit.
 
 ## 4.	Academic Kit Installation
 
