@@ -1,10 +1,11 @@
 # Code Composer Studio Installation Guide
-A few practical points:
+A few practical points before you start:
 
-Note 1: After you download the setup file and you start the installation, I suggest to exit full view for the CCS installation guide and fit it on the side of your installer. That makes it easier to follow instructions. Make sure you perform the steps accurately. Even a small change may result in unintended behavior for your environment. 
-The installer suggests that you turn off your virus protection before the installation begins. If you do so, do not forget to turn it back on after installation is finished.
-While the setup is downloading the files, you may get a prompt from your firewall to give access to a certain file. You need to choose "allow access" in order for the installation to progress.
-This does not take more than half an hour or so unless you have a slow internet connection. 
+* After you download the setup file and you start the installation, it is better to exit full view for the CCS installation guide and fit it on the side of your installer. That makes it easier to follow instructions. 
+* Make sure you perform the steps accurately. Even a small change may result in unintended behavior for your environment.
+*  The installer suggests that you turn off your virus protection before the installation begins. If you do so, do not forget to turn it back on after installation is finished.
+* While the setup is downloading the files, you may get a prompt from your firewall to give access to a certain file. You need to choose "allow access" in order for the installation to progress.
+* This installation should not take more than half an hour or so unless you have a slow internet connection. 
  
 
 ##  1.	CCS Installation
