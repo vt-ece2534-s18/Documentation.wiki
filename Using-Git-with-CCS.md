@@ -23,5 +23,11 @@ Choosing the correct workspace directory to "clone" your repository is very impo
 
 <img width="425" alt="pic3" src="https://user-images.githubusercontent.com/22480469/45223195-780a8400-b26b-11e8-861b-9f6584c0b4f4.PNG">
 
+### Step 6
+Select Importing existing Eclipse projects and click on Next.
+
+### Step 7
+
+
 
 
